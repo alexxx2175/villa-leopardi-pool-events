@@ -755,8 +755,8 @@ function App() {
         <div className="max-w-7xl mx-auto mt-16 md:mt-20 pt-8 border-t border-brand-neutral/10 flex flex-col md:flex-row justify-between items-center gap-6 text-[10px] uppercase tracking-widest opacity-40">
           <p className="text-center md:text-left">{T.footer.copyright}</p>
           <div className="flex flex-wrap justify-center md:justify-end gap-6 md:gap-8">
-            <a href="#" className="hover:text-brand-primary transition-colors">Privacy Policy</a>
-            <a href="#" className="hover:text-brand-primary transition-colors">Cookie Policy</a>
+            <a href="https://www.iubenda.com/privacy-policy/55835656" target="_blank" rel="noopener noreferrer" className="hover:text-brand-primary transition-colors">Privacy Policy</a>
+            <a href="https://villaleopardi.it/cookie-policy-ue/" target="_blank" rel="noopener noreferrer" className="hover:text-brand-primary transition-colors">Cookie Policy</a>
           </div>
         </div>
       </footer>
